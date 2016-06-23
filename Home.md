@@ -1,5 +1,7 @@
 Welcome to the parallax-istanbul wiki!
 
+[sample youtube link](https://www.youtube.com/watch?v=EKphHw9KHtg)
+
 ![1](http://s32.postimg.org/y3sk7nbqb/image.png)
 
 ![2](https://s32.postimg.org/4d5flvqqt/image.png)
