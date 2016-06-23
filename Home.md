@@ -1,8 +1,14 @@
 Welcome to the parallax-istanbul wiki!
 
-![1](https://postimg.org/image/3z43ma6n5/][img]https://s32.postimg.org/3z43ma6n5/image.png)
+![1](http://s32.postimg.org/y3sk7nbqb/image.png)
 
-![2](https://postimg.org/image/u8p652skh/][img]https://s32.postimg.org/u8p652skh/image.png)
+![2](https://s32.postimg.org/4d5flvqqt/image.png)
+ 
+![3](https://s32.postimg.org/si653lb1h/image.png) 
 
-![3](https://postimg.org/image/dm7lvzzmp/][img]https://s32.postimg.org/dm7lvzzmp/image.png)
+![4](https://s32.postimg.org/g4tawold1/image.png) 
+
+![5](https://s32.postimg.org/wh3cmezol/image.png) 
+
+![6](https://s32.postimg.org/6a25qghet/image.png) 
 
